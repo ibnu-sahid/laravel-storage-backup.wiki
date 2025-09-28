@@ -1,5 +1,3 @@
-# 🚀 Installation
-
 Pour installer le package via Composer :
 
 ```bash
