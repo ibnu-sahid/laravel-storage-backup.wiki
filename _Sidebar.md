@@ -1,1 +1,9 @@
-# Customer 
+- [Installation](./Installation)
+- [Configuration](./Configuration)
+- [Utilisation](./Utilisation)
+- [Options de Commande](./Options-de-Commande)
+- [Planification et Nettoyage](./Planification-et-Nettoyage)
+- [Suggestions de Dossiers](./Suggestions-de-Dossiers)
+- [Changelog](./Changelog)
+- [TODO](./TODO)
+- [Auteur & Contributeurs](./Auteur-et-Contributeurs)
