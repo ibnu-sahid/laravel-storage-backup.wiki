@@ -5,5 +5,4 @@
 - [Planification et Nettoyage](./Planification-et-Nettoyage)
 - [Suggestions de Dossiers](./Suggestions-de-Dossiers)
 - [Changelog](./Changelog)
-- [TODO](./TODO)
 - [Auteur & Contributeurs](./Auteur-et-Contributeurs)
