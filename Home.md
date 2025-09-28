@@ -1,4 +1,3 @@
-# Laravel Storage Backup 📦
 Bienvenue sur le Wiki de **Laravel Storage Backup** !
 
 Ce package Laravel vous permet de sauvegarder facilement des dossiers sur différents types de stockages (local, S3, FTP, SFTP, etc).  
